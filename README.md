@@ -1,70 +1,162 @@
-# Getting Started with Create React App
+# AI Invasive Plant Identifier 🌿
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A React-based frontend demonstration of an AI-powered system for identifying invasive plant species. This project focuses on raising awareness about invasive plants and how AI technology can help protect biodiversity.
 
-## Available Scripts
+## 🎯 Project Overview
 
-In the project directory, you can run:
+This application showcases how AI can be used to:
+- Identify invasive plant species from images
+- Educate users about environmental threats
+- Enable community reporting of invasive species sightings
+- Promote biodiversity conservation
 
-### `npm start`
+## ✨ Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### 🏠 Home Page
+- Beautiful hero section with floating leaf animations
+- Clear introduction to the project
+- Quick access buttons to all major features
+- Feature cards highlighting AI capabilities
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### 📸 Upload & Analysis Page
+- Interactive image upload interface
+- Demo mode with simulated AI analysis
+- Beautiful results display with:
+  - Detected species name
+  - Match confidence percentage
+  - Invasive status indicator
+  - Safety recommendations
+- Smooth animations and loading states
 
-### `npm test`
+### 🧠 Awareness Page
+- Comprehensive educational content about:
+  - What invasive plants are
+  - Why they're dangerous
+  - Common invasive species in India
+  - How to identify them
+  - Prevention strategies
+  - How AI helps in detection
+- Interactive cards and visual elements
+- Quote: "Protect biodiversity — one leaf at a time 🌍"
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### 🚨 Report Page
+- User-friendly reporting form with:
+  - Name input
+  - Location field
+  - Optional image upload with preview
+  - Description/notes textarea
+- Success confirmation message
+- Responsive design
 
-### `npm run build`
+### 🧭 Navigation
+- Sticky navbar with smooth hover effects
+- Footer with developer credits
+- Clean, modern design
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 🎨 Design Features
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- **Color Scheme**: Green, beige, and white natural tones
+- **Typography**: Poppins font (from Google Fonts)
+- **Animations**:
+  - Floating leaves
+  - Button hover effects
+  - Smooth page transitions
+  - Loading spinners
+  - Card hover animations
+- **Responsive**: Works on all screen sizes
+- **Accessibility**: Semantic HTML and proper labels
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🚀 Getting Started
 
-### `npm run eject`
+### Prerequisites
+- Node.js (v14 or higher)
+- npm or yarn
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Installation
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+1. Clone the repository or navigate to the project directory:
+```bash
+cd invasive-plant-identifier
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+2. Install dependencies:
+```bash
+npm install
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+3. Start the development server:
+```bash
+npm start
+```
 
-## Learn More
+4. Open [http://localhost:3000](http://localhost:3000) in your browser
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### Build for Production
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```bash
+npm run build
+```
 
-### Code Splitting
+## 📁 Project Structure
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+```
+invasive-plant-identifier/
+├── public/
+│   └── index.html
+├── src/
+│   ├── components/
+│   │   ├── Navbar.js
+│   │   ├── Navbar.css
+│   │   ├── Footer.js
+│   │   └── Footer.css
+│   ├── pages/
+│   │   ├── Home.js
+│   │   ├── Home.css
+│   │   ├── Upload.js
+│   │   ├── Upload.css
+│   │   ├── Awareness.js
+│   │   ├── Awareness.css
+│   │   ├── Report.js
+│   │   └── Report.css
+│   ├── App.js
+│   ├── App.css
+│   ├── index.js
+│   └── index.css
+└── package.json
+```
 
-### Analyzing the Bundle Size
+## 🛠️ Technologies Used
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+- **React** 19.2.0 - UI library
+- **React Router DOM** - Client-side routing
+- **CSS3** - Styling and animations
+- **Google Fonts (Poppins)** - Typography
 
-### Making a Progressive Web App
+## 📝 Important Notes
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+- This is a **frontend-only demonstration**
+- All AI predictions are **simulated** (demo mode)
+- No backend is implemented
+- Form submissions are simulated locally
+- Perfect for presentations and showcasing UI/UX concepts
 
-### Advanced Configuration
+## 🌱 About Invasive Plants
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+Invasive plants pose a serious threat to ecosystems worldwide. This project highlights:
+- The damage they cause to biodiversity
+- Common invasive species in India (Water Hyacinth, Lantana Camara, Parthenium)
+- How technology can help in early detection
+- Community participation in conservation efforts
 
-### Deployment
+## 👨‍💻 Developer
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+**Honey Rao**
+- AI for Environmental Awareness 🌱
 
-### `npm run build` fails to minify
+## 📜 License
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+© 2025 All Rights Reserved
+
+---
+
+**Note**: This project is for demonstration and educational purposes only.
